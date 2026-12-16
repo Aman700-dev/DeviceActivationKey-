@@ -25,5 +25,12 @@
         "expirydate": "20-05-2027",
         "Allowoffline": false
     },
+     {
+        "device_id": "fb4cae25cb706223",
+        "username": "Exness",
+        "key": "Clone123",
+        "expirydate": "17-10-2026",
+        "Allowoffline": false
+    },
         
 ]
